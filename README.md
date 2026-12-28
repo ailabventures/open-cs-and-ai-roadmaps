@@ -2,7 +2,7 @@
 
 A practitioner-curated index mapping **real engineering job descriptions** and **classic university CS curricula** to free, browser-native interactive simulations on [iLearn by AI Lab Ventures](https://ilearn.ailabventures.com/). Every course starts with open Level 1 readings and labs you can run directly in your browser with zero setup.
 
-> **Browse the full catalog:** [All 70 Courses & 1,050+ Chapters](https://ilearn.ailabventures.com/learn/) · [Plans & Academic Teams](https://ilearn.ailabventures.com/pricing/)
+> **Browse the full catalog:** [All 71 Courses & 1,050+ Chapters](https://ilearn.ailabventures.com/learn/) · [Plans & Academic Teams](https://ilearn.ailabventures.com/pricing/)
 
 ---
 
